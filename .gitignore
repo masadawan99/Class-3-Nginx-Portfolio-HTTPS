@@ -1,0 +1,10 @@
+# Security: never commit private keys or secrets
+*.pem
+*.ppk
+*.key
+.env
+.env.*
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

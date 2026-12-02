@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Asad - Cloud &amp; DevOps Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="logo"><span>MA</span> Muhammad Asad</a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#tls">Nginx &amp; TLS</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle dark mode">Dark Mode</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="kicker">AWS EC2 • NGINX • HTTPS / TLS</span>
+          <h1>Cloud &amp; Web Infrastructure Projects</h1>
+          <p class="lead">
+            Practical Linux, Nginx, Docker, and AWS EC2 setups focused on clean server configs,
+            least-privilege permissions, and automated TLS certificates.
+          </p>
+          <div class="actions">
+            <a href="#projects" class="btn primary">View Projects</a>
+            <a href="https://github.com/masadawan99" target="_blank" rel="noopener" class="btn ghost">GitHub Profile</a>
+          </div>
+        </div>
+        <div class="status-card">
+          <div class="status-head"><span class="dot"></span> Nginx Status: Healthy (200 OK)</div>
+          <div class="metric"><span>Compression</span><strong>gzip enabled</strong></div>
+          <div class="metric"><span>Asset Cache</span><strong>30d immutable</strong></div>
+          <div class="metric"><span>Web Root</span><strong>/var/www/mysite (www-data)</strong></div>
+          <div class="metric"><span>Permissions</span><strong>Dirs 755 • Files 644</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About This Setup</h2>
+        <p class="section-sub">
+          Static HTML/CSS/JS site served by Nginx with gzip compression, 30-day static asset caching,
+          proper www-data file permissions, and Certbot Let's Encrypt HTTPS.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects" class="section alt">
+      <div class="container">
+        <h2>Recent Labs</h2>
+        <div class="cards">
+          <article class="card">
+            <span class="tag">AWS EC2</span>
+            <h3>Ubuntu Server Bootstrap</h3>
+            <p>Locked down Security Groups (SSH 22 restricted, HTTP/HTTPS open), EBS gp3 mounts, and Nginx setup.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Linux</span>
+            <h3>Sysadmin &amp; Permissions</h3>
+            <p>Ubuntu 22.04 CLI workflows, user/group policies, password aging, and /srv/project permissions.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Nginx + TLS</span>
+            <h3>Static Hosting &amp; Certbot</h3>
+            <p>Event-driven static hosting with gzip, 30-day cache headers, error log debugging, and HTTPS.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tls" class="section">
+      <div class="container">
+        <h2>Request &amp; TLS Flow</h2>
+        <div class="flow-strip">
+          <div class="node"><strong>1. Browser</strong><span>Requests HTTPS (443)</span></div>
+          <div class="node"><strong>2. DNS</strong><span>Resolves Elastic IP</span></div>
+          <div class="node"><strong>3. TLS 1.3</strong><span>Certbot certificate</span></div>
+          <div class="node"><strong>4. Nginx</strong><span>Serves cached assets</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container contact-box">
+        <div>
+          <h2>Get In Touch</h2>
+          <p class="section-sub">Open to collaborating on cloud, Linux, and DevOps projects.</p>
+        </div>
+        <form id="contactForm" class="form">
+          <input type="text" id="name" placeholder="Your name" required />
+          <input type="email" id="email" placeholder="Your email" required />
+          <textarea id="message" rows="3" placeholder="Message..." required></textarea>
+          <button type="submit" class="btn primary">Send Message</button>
+          <p id="formFeedback" class="feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© 2026 Muhammad Asad</span>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
